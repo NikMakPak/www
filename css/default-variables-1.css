@@ -1,0 +1,143 @@
+:root {
+    --color-white: #ffffff;
+    --color-white-rgb: 255,255,255;
+    --color-black: #011538;
+    --color-black-rgb: 0,10,13;
+    --color-dark: #0C1B20;
+    --color-dark-rgb: 12,27,32;
+    --color-dark-hover: #0c0e12;
+    --color-dark-hover-rgba: 12,14,18;
+    --color-primary: #F0EAE3;
+    --color-primary-rgb: 240,234,227;
+    --color-accent: #199F87;
+    --color-accent-rgb: 25, 159, 135;
+    --color-accent-light: #F0EAE3;
+    --color-accent-light-rgb: 240,234,227;
+    --color-accent-hover: #BF9E77;
+    --color-accent-hover-rgb: 153,118,80;
+    --color-card-tag: #BF9E77;
+    --color-filter-city: #BF9E77;
+    --color-deep-dark-rgb: 6, 18, 23;
+}
+
+:root .dubai, :root .oman {
+    --color-white: #ffffff;
+    --color-white-rgb: 255,255,255;
+    --color-black: #010101;
+    --color-black-rgb: 1,1,1;
+    --color-dark: #15191F;
+    --color-dark-rgb: 21,25,31;
+    --color-dark-hover: #0c0e12;
+    --color-dark-hover-rgba: 12,14,18;
+    --color-primary: #C1E2EA;
+    --color-primary-rgb: 193,226,234;
+    --color-accent: #0E3361;
+    --color-accent-rgb: 14,51,97;
+    --color-accent-light: #E2F2F5;
+    --color-accent-light-rgb: 226,242,245;
+    --color-accent-hover: #082344;
+    --color-accent-hover-rgb: 8,35,68;
+    --color-card-tag: #fff;
+    --color-filter-city: #C1E2EA;
+}
+
+:root .london {
+    --color-white: #ffffff;
+    --color-white-rgb: 255,255,255;
+    --color-black: #010101;
+    --color-black-rgb: 1,1,1;
+    --color-dark: #151F1D;
+    --color-dark-rgb: 21,31,29;
+    --color-dark-hover: #0c0e12;
+    --color-dark-hover-rgba: 12,14,18;
+    --color-primary: #E3F0EE;
+    --color-primary-rgb: 227,240,238;
+    --color-accent: #4D726B;
+    --color-accent-rgb: 77,114,107;
+    --color-accent-light: #F0EAE3;
+    --color-accent-light-rgb: 240,234,227;
+    --color-accent-hover: #354e49;
+    --color-accent-hover-rgb: 53,78,73;
+    --color-card-tag: #fff;
+    --color-filter-city: #4D726B;
+}
+
+:root .retail {
+    --color-white: #ffffff;
+    --color-white-rgb: 255,255,255;
+    --color-black: #010101;
+    --color-black-rgb: 1,1,1;
+    --color-dark: #151F1D;
+    --color-dark-rgb: 21,31,29;
+    --color-primary: #E3F0EE;
+    --color-primary-rgb: 227,240,238;
+    --color-accent: #4D726B;
+    --color-accent-rgb: 77,114,107;
+    --color-accent-light: #F0EAE3;
+    --color-accent-light-rgb: 240,234,227;
+    --color-accent-hover: #354e49;
+    --color-accent-hover-rgb: 53,78,73;
+    --color-card-tag: #fff;
+    --color-filter-city: #4D726B;
+}
+
+:root .country {
+    --color-white: #ffffff;
+    --color-white-rgb: 255,255,255;
+    --color-black: #010101;
+    --color-black-rgb: 1,1,1;
+    --color-dark: #060D00;
+    --color-dark-rgb: 6,13,0;
+    --color-primary: #E9F0E3;
+    --color-primary-rgb: 233,240,227;
+    --color-accent: #9AAF89;
+    --color-accent-rgb: 154,175,137;
+    --color-accent-light: #F0EAE3;
+    --color-accent-light-rgb: 240,234,227;
+    --color-accent-hover: #728562;
+    --color-accent-hover-rgb: 114,133,98;
+    --color-card-tag: #fff;
+    --color-filter-city: #9AAF89;
+}
+
+:root .turkey {
+    --color-white: #ffffff;
+    --color-white-rgb: 255,255,255;
+    --color-black: #0D0D0D;
+    --color-black-rgb: 13,13,13;
+    --color-dark: #0C1B20;
+    --color-dark-rgb: 12,27,32;
+    --color-dark-hover: #0c0e12;
+    --color-dark-hover-rgba: 12,14,18;
+    --color-primary: #F0EAE3;
+    --color-primary-rgb: 240,234,227;
+    --color-accent: #EB9444;
+    --color-accent-rgb: 235,148,68;
+    --color-accent-light: #F0EAE3;
+    --color-accent-light-rgb: 240,234,227;
+    --color-accent-hover: #C77D39;
+    --color-accent-hover-rgb: 199,125,57;
+    --color-card-tag: #EB9444;
+    --color-filter-city: #EB9444;
+}
+
+:root .mansions {
+    --color-white: #ffffff;
+    --color-white-rgb: 255,255,255;
+    --color-black: #0D0D0D;
+    --color-black-rgb: 13,13,13;
+    --color-dark: #0C1B20;
+    --color-dark-rgb: 12,27,32;
+    --color-dark-hover: #0c0e12;
+    --color-dark-hover-rgba: 12,14,18;
+    --color-primary: #F0EAE3;
+    --color-primary-rgb: 240,234,227;
+    --color-accent: #B98E7B;
+    --color-accent-rgb: 185,142,123;
+    --color-accent-light: #F0EAE3;
+    --color-accent-light-rgb: 240,234,227;
+    --color-accent-hover: #8E604C;
+    --color-accent-hover-rgb: 142,96,76;
+    --color-card-tag: #B98E7B;
+    --color-filter-city: #B98E7B;
+}
